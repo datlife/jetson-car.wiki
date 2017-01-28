@@ -25,11 +25,11 @@ sudo sed -i '$s/$/ usbcore.autosuspend=-1/'  /boot/extlinux/extlinux.conf
 ## Enable Max Performance
 * NVIDIA disabled CPU max performance for power saving feature. This will unlock that
 
-# Create script to unlock CPU performance
+* Create script to unlock CPU performance
 ```shell
 sudo vim /usr/local/bin/max_perf.sh
 ```
-# Copy this code into the file
+* Copy this code into the file
 ```shell
 #!/bin/sh
 # Set CPU to full performance on NVIDIA Jetson TK1 Development Kit
@@ -39,7 +39,9 @@ if [ $(id -u) != 0 ]; then
    exit
 fi
  
-# To obtain full performance on the CPU (eg: for performance measurements or benchmarking or when you don't care about power draw), you can disable CPU scaling and force the 4 main CPU cores to always run at max performance until reboot:
+# To obtain full performance on the CPU 
+# eg: for performance measurements or benchmarking or when you don't care about power draw
+# you can disable CPU scaling and force the 4 main CPU cores to always run at max performance until reboot:
  
 echo 0 > /sys/devices/system/cpu/cpuquiet/tegra_cpuquiet/enable
 echo 1 > /sys/devices/system/cpu/cpu0/online
@@ -53,8 +55,6 @@ echo 852000000 > /sys/kernel/debug/clock/override.gbus/rate
 echo 1 > /sys/kernel/debug/clock/override.gbus/state
 
 ```
-# Add script to run at maximum performance
-sudo cp max_performance.sh /usr/local/bin
 
 # And add them to the startup script, as well as a few other tidbits
 sudo cp rc.local/etc
