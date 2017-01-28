@@ -1,4 +1,4 @@
-## 1. Install necessary packages:
+## Install necessary packages:
 
 ```shell
 # `These repositories should already be in place, but check to make sure`
@@ -20,14 +20,17 @@ sudo sed -i 's/usb_port_owner_info=0/usb_port_owner_info=2/' /boot/extlinux/extl
 
 # Disable USB auto-suspend
 sudo sed -i '$s/$/ usbcore.autosuspend=-1/'  /boot/extlinux/extlinux.conf
+```
 
+## Enable Max Performance
+* NVIDIA disabled CPU max performance for power saving feature. This will unlock that
 
+```
 # Add script to run at maximum performance
 sudo cp max_performance.sh /usr/local/bin
 
 # And add them to the startup script, as well as a few other tidbits
 sudo cp rc.local/etc
-
 ```
 
 
