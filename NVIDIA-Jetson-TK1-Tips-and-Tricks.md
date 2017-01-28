@@ -23,7 +23,7 @@ sudo sed -i '$s/$/ usbcore.autosuspend=-1/'  /boot/extlinux/extlinux.conf
 ```
 
 ## Enable Max Performance
-* NVIDIA disabled CPU max performance for power saving feature. This will unlock that
+NVIDIA disabled CPU max performance for power saving feature. This will unlock that
 
 * Create script to unlock CPU performance
 ```shell
@@ -56,8 +56,23 @@ echo 1 > /sys/kernel/debug/clock/override.gbus/state
 
 ```
 
-# And add them to the startup script, as well as a few other tidbits
-sudo cp rc.local/etc
+* Add to the startup script:
+```shell
+sudo vim etc/rc.local
 ```
+* Copy and save the change
+```shell
+#!/bin/sh -e
+# rc.local
+#
+# Make sure that the script will "exit 0" on success or any other value on error.
+#
+# In order to enable or disable this script just change the execution bits.
+#
 
+# Turn up the CPU and GPU for max performance
+/usr/local/bin/max_perf.sh
+
+exit 0
+```
 
