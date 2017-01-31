@@ -10,3 +10,6 @@ sudo apt-get install libopencv4tegra-python
 
 ### Install ROS and Dependencies
 --------------------------------
+```shell
+# http://wiki.ros.org/NvidiaJetsonTK1
+```
