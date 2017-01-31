@@ -6,6 +6,8 @@
 sudo apt-get install libblas-dev liblapack-dev libatlas-base-dev gfortran
 sudo apt-get install libopencv4tegra-python
 
+# The scipy takes sometime to build and install
+sudo pip install -v keras 
 ```
 
 ### Install ROS and Dependencies
