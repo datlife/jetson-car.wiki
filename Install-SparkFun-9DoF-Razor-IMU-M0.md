@@ -20,3 +20,9 @@ https://raw.githubusercontent.com/sparkfun/Arduino_Boards/master/IDE_Board_Manag
    * Download Firmware [here](https://cdn.sparkfun.com/assets/learn_tutorials/5/6/7/_9DoF_Razor_M0_Firmware-v1.0.0.zip)
    * Open `.ino` file in _9Dof... directory.
    * Click compile button.
+
+
+*Reference*
+```
+https://learn.sparkfun.com/tutorials/9dof-razor-imu-m0-hookup-guide
+```
