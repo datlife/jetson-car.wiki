@@ -9,5 +9,8 @@ From laptop:
 ```
 ssh ubuntu@tegra-ubuntu -L 5900:localhost:5900 "x11vnc -display :0 -noxdamage"
 ```
+where:
+`ubuntu@tegra-ubuntu`: your computer name and address
+
 
 From Laptop, install any VNC Viewer and connect to remote to the Jetson TK1 through port :5900
