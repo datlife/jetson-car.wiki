@@ -13,4 +13,4 @@ where:
 `ubuntu@tegra-ubuntu`: your computer name and address
 
 
-From Laptop, install any VNC Viewer and connect to remote to the Jetson TK1 through port :5900
+From Laptop, install any VNC Viewer (I used gtkVNCViewer and connect to remote through port :5900)
